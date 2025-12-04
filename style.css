@@ -1,0 +1,45 @@
+* {
+    font-family: "Roboto";
+}
+/*Terminar el header más tarde*/
+.header {
+    background-color: #1F2937;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 15px;
+    padding-right: 15px;
+
+    max-width: 1000px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header h2 {
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+.header ul {
+    font-size: 18px;
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.header a:visited, header a:link {
+    color: #E5E7EB;
+}
+
+.header a:hover {
+    color: #BBBBBB;
+}
+
+.header a:active {
+    color: #FFFFFF;
+}

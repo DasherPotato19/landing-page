@@ -192,3 +192,12 @@ a {
 
     padding: 5px 30px;
 }
+
+footer {
+    background-color: #1F2937;
+    font-size: 18px;
+    color: #E5E7EB;
+
+    display: flex;
+    justify-content: center;
+}

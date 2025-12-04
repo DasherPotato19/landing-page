@@ -1,8 +1,8 @@
 * {
     font-family: "Roboto";
+    box-sizing: border-box;
 }
 
-/*Delete later*/
 img {
     width: 200px;
 }
@@ -93,4 +93,31 @@ a {
     display: flex;
     flex-direction: column;
     align-items: center;
+    gap: 20px;
+    padding-bottom: 80px;
+}
+
+.images-container {
+    display: flex;
+    gap: 70px;
+}
+
+.individual-image-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.images-section figcaption {
+    text-align: center;
+    /* El ancho de las imágenes */
+    max-width: 200px;
+    font-size: 18px;
+    color: gray;
+}
+
+.images-section img {
+    border: 5px solid #3882F6;
+    border-radius: 15px;
 }
